@@ -1,5 +1,5 @@
 In this section we will discuss how to get the system up and running. As discussed earlier the code base is divided into two; the Base Station and the Vehicle. In order to start we first need to setup the USB over IP. This is how its done:  
-  
+## Setting USB over IP--->
 ### On the BS side(linux):
 
 1. ```sudo apt-get install linux-tools-generic hwdata```
