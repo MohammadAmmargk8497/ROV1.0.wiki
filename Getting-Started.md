@@ -40,5 +40,18 @@ In this section we will discuss how to get the system up and running. As discuss
 
 7. ```sudo usbip attach -r "IP Address" -b "Bus ID"```
 
+## Execute the Scripts  
+
+### Vehicle Side (RPI) 
+
+1. ```cd Desktop/ROV1.0``` and ```python Control.py```
+
+2. ```python cam_vehicle.py```
+
+### BS Side
+
+1. ``` python joystickrender.py```
+
+2. ``` python opencvserver.py```
 
 
